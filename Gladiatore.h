@@ -15,10 +15,10 @@ public:
     Gladiatore(std::string nome, int hpMax, std::string nomeArma, int dannoArma, int bonusCritico);
     
     // FIXME: Issue #2 - Il distruttore non è virtuale!
-    ~Gladiatore();
+    virtual ~Gladiatore();
 
     // FIXME: Issue #1 - Passaggio per valore invece che per riferimento
-    virtual void attacca(Gladiatore bersaglio);
+    virtual void attacca(Gladiatore& bersaglio);
 
     virtual void subisciDanno(int danno);
     

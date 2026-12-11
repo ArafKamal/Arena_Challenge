@@ -14,4 +14,6 @@ add_executable(Arena_Challenge
         Guerriero.cpp 
         Guerriero.h 
         Mago.cpp 
-        Mago.h)
+        Mago.h
+        assassino.cpp
+        assassino.h)

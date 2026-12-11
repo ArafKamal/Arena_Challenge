@@ -11,7 +11,7 @@ Gladiatore::~Gladiatore() {
     delete arma;
 }
 
-void Gladiatore::attacca(Gladiatore bersaglio) {
+void Gladiatore::attacca(Gladiatore& bersaglio) {
     int danno = arma->calcolaDanno();
     std::cout << nome << " attacca " << bersaglio.getNome() << " con " << arma->getNome() 
               << " infliggendo " << danno << " danni!" << std::endl;
